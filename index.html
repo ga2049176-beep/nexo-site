@@ -1,255 +1,88 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NEXO Digital Studio — criação de sites modernos para empresas.">
-  <title>NEXO Digital Studio | Sua empresa conectada</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: #080c16;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 22px 8%;
-      border-bottom: 1px solid #202a3b;
-    }
-
-    .logo {
-      font-size: 25px;
-      font-weight: 900;
-      letter-spacing: 2px;
-    }
-
-    .logo span { color: #168cff; }
-
-    nav a {
-      color: #ddd;
-      text-decoration: none;
-      margin-left: 22px;
-      font-size: 14px;
-    }
-
-    nav a:hover { color: #168cff; }
-
-    .hero {
-      min-height: 570px;
-      padding: 110px 8%;
-      display: flex;
-      align-items: center;
-      background:
-        radial-gradient(ellipse at 80% 40%, #10366a 0%, transparent 50%);
-    }
-
-    .hero-content { max-width: 680px; }
-
-    .tag {
-      color: #168cff;
-      font-size: 13px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
-
-    h1 {
-      font-size: clamp(42px, 7vw, 72px);
-      line-height: 1.08;
-      margin: 22px 0;
-    }
-
-    h1 span { color: #168cff; }
-
-    .hero p {
-      color: #aeb9ca;
-      font-size: 18px;
-      max-width: 540px;
-      margin-bottom: 32px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: linear-gradient(90deg, #0876ed, #16a2ff);
-      color: white;
-      text-decoration: none;
-      padding: 14px 27px;
-      border-radius: 8px;
-      font-weight: bold;
-    }
-
-    section { padding: 85px 8%; }
-
-    .section-title {
-      font-size: 35px;
-      margin-bottom: 12px;
-    }
-
-    .subtitle {
-      color: #9ca9bb;
-      margin-bottom: 38px;
-    }
-
-    .services {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .service {
-      padding: 28px;
-      background: #111a2a;
-      border: 1px solid #25334a;
-      border-radius: 12px;
-    }
-
-    .service .symbol {
-      color: #168cff;
-      font-size: 30px;
-    }
-
-    .service h3 { margin: 12px 0; }
-
-    .service p {
-      color: #aeb9ca;
-      font-size: 14px;
-    }
-
-    .about {
-      background: #0d1422;
-    }
-
-    .about p {
-      max-width: 720px;
-      color: #b3bfd0;
-      margin-top: 18px;
-    }
-
-    .contact {
-      text-align: center;
-      background: radial-gradient(ellipse, #102b50, #080c16 70%);
-    }
-
-    .contact p {
-      color: #b3bfd0;
-      margin: 18px 0 28px;
-    }
-
-    footer {
-      padding: 25px 8%;
-      text-align: center;
-      color: #8290a5;
-      border-top: 1px solid #202a3b;
-      font-size: 13px;
-    }
-
-    @media (max-width: 700px) {
-      header {
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      nav a {
-        margin: 0 7px;
-        font-size: 12px;
-      }
-
-      .hero {
-        min-height: 490px;
-        padding: 75px 7%;
-      }
-
-      section { padding: 65px 7%; }
-
-      .services { grid-template-columns: 1fr; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="NEXO Digital Studio: criação de sites modernos e responsivos para empresas.">
+<title>NEXO Digital Studio | Sua empresa conectada</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--text:#f5f8ff;--muted:#aab7ca;--blue:#168cff;--cyan:#53b5ff;--line:rgba(174,199,230,.15);--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}.container{width:min(var(--max),88%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,13,24,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:2px}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#168cff,#0753b5)}.brand b{color:var(--cyan)}
+.links{display:flex;align-items:center;gap:24px}.links a{color:var(--muted);text-decoration:none;font-size:.92rem}.links a:hover{color:white}.menu{display:none;background:var(--panel);color:white;border:1px solid var(--line);border-radius:9px;padding:9px 12px}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:750;color:white;background:linear-gradient(100deg,#0875e8,#169fff);box-shadow:0 10px 30px rgba(9,119,235,.2);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.alt{background:transparent;border:1px solid rgba(83,181,255,.45);box-shadow:none;color:#cde8ff}
+.hero{padding:108px 0 96px;background:radial-gradient(ellipse at 82% 35%,rgba(12,105,210,.28),transparent 38%),radial-gradient(ellipse at 10% 90%,rgba(12,75,150,.16),transparent 35%)}
+.eyebrow{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase}h1{max-width:820px;margin:20px 0;font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.04;letter-spacing:-2px}h1 span{color:var(--cyan)}.lead{max-width:650px;color:var(--muted);font-size:1.1rem;margin-bottom:28px}.actions{display:flex;flex-wrap:wrap;gap:13px}.trust{margin-top:28px;color:#8292aa;font-size:.88rem}
+section{padding:84px 0}.head{max-width:720px;margin-bottom:36px}.head h2,.about h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;letter-spacing:-1px;margin:10px 0 12px}.head p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:26px;background:linear-gradient(150deg,#142238,#0d1625);border:1px solid var(--line);border-radius:16px}.ico{display:grid;place-items:center;width:45px;height:45px;margin-bottom:16px;border-radius:12px;color:var(--cyan);background:rgba(22,140,255,.12);font-size:1.3rem}.card h3{margin-bottom:9px}.card p,.card li{color:var(--muted);font-size:.93rem}.card ul{padding-left:18px;margin-top:12px}.card li+li{margin-top:4px}
+.soft{background:#0c1422;border-block:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;border:1px solid var(--line);border-radius:14px;background:#101a2b}.step small{color:var(--cyan);font-weight:800;letter-spacing:1px}.step h3{margin:8px 0}.step p{color:var(--muted);font-size:.9rem}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about p{color:var(--muted)}.about p+p{margin-top:13px}.panel{padding:30px;border:1px solid rgba(83,181,255,.22);border-radius:18px;background:radial-gradient(circle at 80% 10%,rgba(22,140,255,.18),transparent 45%),var(--panel)}.panel strong{display:block;font-size:1.45rem;margin-bottom:10px}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}details{padding:20px;border:1px solid var(--line);border-radius:13px;background:var(--panel)}summary{cursor:pointer;font-weight:750}details p{color:var(--muted);margin-top:11px;font-size:.93rem}
+.contact{text-align:center;padding:75px 22px;border:1px solid rgba(83,181,255,.2);border-radius:22px;background:radial-gradient(ellipse at 50% 0%,rgba(17,105,200,.25),transparent 60%),#0d1728}.contact h2{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:12px 0}.contact p{max-width:620px;margin:0 auto 24px;color:var(--muted)}
+footer{padding:26px 0;border-top:1px solid var(--line);color:#8190a5;font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.foot a{color:#a9d9ff;text-decoration:none}
+.float{position:fixed;right:18px;bottom:18px;z-index:15;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;color:white;background:#126fd0;border:1px solid #ffffff33;text-decoration:none;font-size:1.4rem;box-shadow:0 8px 28px #0006}
+@media(max-width:850px){.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr}}
+@media(max-width:620px){.nav{min-height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 6%;flex-direction:column;align-items:stretch;background:#0b1321;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero{padding:78px 0}.hero h1{letter-spacing:-1.4px}section{padding:65px 0}.cards,.steps,.faq{grid-template-columns:1fr}.contact{padding:60px 18px}}
+</style>
 </head>
-
 <body>
-
-  <header>
-    <div class="logo">NEXO<span>.</span></div>
-    <nav>
-      <a href="#inicio">Início</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#contato">Contato</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-content">
-        <div class="tag">NEXO DIGITAL STUDIO</div>
-        <h1>Sua empresa conectada ao <span>futuro.</span></h1>
-        <p>
-          Criamos experiências digitais modernas para empresas
-          que desejam construir uma presença profissional na internet.
-        </p>
-        <a href="#contato" class="btn">Conheça nossos serviços →</a>
-      </div>
-    </section>
-
-    <section id="servicos">
-      <h2 class="section-title">Nossas soluções</h2>
-      <p class="subtitle">Tecnologia e criatividade para seu negócio.</p>
-
-      <div class="services">
-        <article class="service">
-          <div class="symbol">⌘</div>
-          <h3>Criação de sites</h3>
-          <p>Sites modernos, responsivos e personalizados para sua empresa.</p>
-        </article>
-
-        <article class="service">
-          <div class="symbol">✳</div>
-          <h3>Design digital</h3>
-          <p>Identidade visual e materiais digitais para sua marca.</p>
-        </article>
-
-        <article class="service">
-          <div class="symbol">↗</div>
-          <h3>Presença online</h3>
-          <p>Soluções para apresentar seu negócio ao mundo digital.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="about" id="sobre">
-      <h2 class="section-title">Sobre a NEXO</h2>
-      <p>
-        A NEXO Digital Studio nasceu com o propósito de aproximar
-        empresas da tecnologia. Desenvolvemos soluções digitais
-        com foco em design, funcionalidade e experiência do usuário.
-      </p>
-    </section>
-
-    <section class="contact" id="contato">
-      <h2 class="section-title">Vamos criar algo incrível?</h2>
-      <p>Seu próximo projeto digital começa com uma conversa.</p>
-      <a href="mailto:contato@exemplo.com" class="btn">
-        Entre em contato →
-      </a>
-    </section>
-  </main>
-
-  <footer>
-    © 2026 NEXO Digital Studio. Todos os direitos reservados.
-  </footer>
-
+<header><div class="container nav">
+<a class="brand" href="#inicio"><span class="mark">N.</span><span>NEXO<b>.</b></span></a>
+<button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+<nav class="links" id="links"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#processo">Como funciona</a><a href="#sobre">Sobre</a><a class="btn" href="https://www.instagram.com/nexodigitalstudio0/" target="_blank" rel="noopener noreferrer">Fale conosco ↗</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="container">
+<div class="eyebrow">NEXO DIGITAL STUDIO</div>
+<h1>Sua empresa conectada ao <span>mundo digital.</span></h1>
+<p class="lead">Criamos sites modernos e personalizados para apresentar seu negócio com clareza, profissionalismo e uma experiência que funciona em celulares e computadores.</p>
+<div class="actions"><a class="btn" href="https://www.instagram.com/nexodigitalstudio0/" target="_blank" rel="noopener noreferrer">Solicitar orçamento ↗</a><a class="btn alt" href="#servicos">Conhecer serviços</a></div>
+<p class="trust">Design responsivo · Comunicação direta · Projetos sob medida</p>
+</div></section>
+<section id="servicos"><div class="container">
+<div class="head"><div class="eyebrow">O QUE FAZEMOS</div><h2>Uma presença digital que apresenta bem o seu negócio.</h2><p>A NEXO desenvolve páginas pensadas para explicar o que sua empresa oferece e facilitar o contato de quem visita seu site.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">▣</div><h3>Sites institucionais</h3><p>Um espaço profissional para apresentar sua empresa, sua história, seus diferenciais e as formas de atendimento.</p><ul><li>Apresentação da empresa</li><li>Serviços e diferenciais</li><li>Localização e contato</li></ul></article>
+<article class="card"><div class="ico">▤</div><h3>Catálogos digitais</h3><p>Uma vitrine online para organizar produtos ou serviços e ajudar o cliente a conhecer suas opções.</p><ul><li>Fotos e descrições</li><li>Informações de produtos</li><li>Botões para tirar dúvidas</li></ul></article>
+<article class="card"><div class="ico">↗</div><h3>Landing pages</h3><p>Páginas objetivas para divulgar um serviço, campanha, produto ou evento com uma chamada clara para ação.</p><ul><li>Mensagem principal em destaque</li><li>Benefícios e informações</li><li>Botão de contato</li></ul></article>
+<article class="card"><div class="ico">▱</div><h3>Design responsivo</h3><p>Organização do conteúdo para facilitar a navegação em diferentes tamanhos de tela.</p><ul><li>Adaptação para celular</li><li>Visual para computador</li><li>Leitura e navegação simples</li></ul></article>
+<article class="card"><div class="ico">✧</div><h3>Identidade visual para páginas</h3><p>Escolha de cores, fontes e elementos visuais alinhados à personalidade do negócio.</p><ul><li>Estilo visual consistente</li><li>Hierarquia de informações</li><li>Apresentação organizada</li></ul></article>
+<article class="card"><div class="ico">◎</div><h3>Atualizações e melhorias</h3><p>Ajustes em páginas existentes para manter informações, textos e formas de contato atualizados.</p><ul><li>Correções de conteúdo</li><li>Melhorias visuais</li><li>Atualização de contatos</li></ul></article>
+</div></div></section>
+<section class="soft" id="processo"><div class="container">
+<div class="head"><div class="eyebrow">COMO FUNCIONA</div><h2>Do primeiro contato à publicação.</h2><p>Um processo simples, com alinhamento antes de começar e aprovação do cliente durante o desenvolvimento.</p></div>
+<div class="steps">
+<article class="step"><small>ETAPA 01</small><h3>Conversa inicial</h3><p>Entendemos o negócio, o público e o objetivo do site.</p></article>
+<article class="step"><small>ETAPA 02</small><h3>Planejamento</h3><p>Definimos páginas, conteúdo, recursos, prazo e orçamento.</p></article>
+<article class="step"><small>ETAPA 03</small><h3>Desenvolvimento</h3><p>Montamos o site e apresentamos uma versão para avaliação.</p></article>
+<article class="step"><small>ETAPA 04</small><h3>Entrega</h3><p>Após aprovação e ajustes combinados, publicamos o projeto.</p></article>
+</div></div></section>
+<section id="sobre"><div class="container aboutgrid">
+<div class="about"><div class="eyebrow">SOBRE A NEXO</div><h2>Tecnologia com propósito e atenção aos detalhes.</h2><p>A NEXO Digital Studio é um estúdio independente em desenvolvimento, dedicado à criação de experiências digitais para pequenos negócios, profissionais e empresas.</p><p>Nosso foco é construir páginas bonitas, claras e funcionais, que ajudem cada negócio a apresentar melhor seus produtos e serviços na internet.</p></div>
+<div class="panel"><strong>Seu negócio merece ser bem apresentado.</strong><p class="muted">Um site pode reunir em um só lugar as informações mais importantes da empresa: o que ela faz, como trabalha, onde atende e como entrar em contato.</p></div>
+</div></section>
+<section class="soft" id="duvidas"><div class="container">
+<div class="head"><div class="eyebrow">DÚVIDAS FREQUENTES</div><h2>Antes de começar seu projeto.</h2></div>
+<div class="faq">
+<details><summary>O site funciona no celular?</summary><p>Sim. Os projetos são planejados para se adaptar a celulares, tablets e computadores.</p></details>
+<details><summary>Como faço para pedir um orçamento?</summary><p>Entre em contato pelo Instagram da NEXO. Vamos conversar sobre o objetivo e as necessidades do seu projeto.</p></details>
+<details><summary>Quanto custa criar um site?</summary><p>O valor depende das páginas, dos recursos e do conteúdo necessário. Cada projeto recebe um orçamento antes do início.</p></details>
+<details><summary>O que preciso fornecer?</summary><p>Em geral, informações sobre a empresa, textos, logotipo, fotos e formas de contato. Podemos alinhar os detalhes na conversa inicial.</p></details>
+</div></div></section>
+<section><div class="container"><div class="contact" id="contato">
+<div class="eyebrow">VAMOS CONVERSAR?</div><h2>Seu próximo projeto começa aqui.</h2><p>Conte um pouco sobre sua empresa e o que você precisa. Entre em contato com a NEXO pelo Instagram para conversar sobre seu site.</p>
+<a class="btn" href="https://www.instagram.com/nexodigitalstudio0/" target="_blank" rel="noopener noreferrer">Entre em contato pelo Instagram ↗</a>
+</div></div></section>
+</main>
+<footer><div class="container foot"><span>© <span id="year">2026</span> NEXO Digital Studio. Todos os direitos reservados.</span><a href="https://www.instagram.com/nexodigitalstudio0/" target="_blank" rel="noopener noreferrer">@nexodigitalstudio0 ↗</a></div></footer>
+<a class="float" href="https://www.instagram.com/nexodigitalstudio0/" target="_blank" rel="noopener noreferrer" aria-label="Fale com a NEXO pelo Instagram">◎</a>
+<script>
+const menu=document.getElementById("menu"),links=document.getElementById("links");
+menu.addEventListener("click",()=>{const open=links.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"✕":"☰";});
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰";}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
