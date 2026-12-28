@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXO Digital Studio — criação de sites modernos para empresas.">
+  <title>NEXO Digital Studio | Sua empresa conectada</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: #080c16;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #202a3b;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span { color: #168cff; }
+
+    nav a {
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #168cff; }
+
+    .hero {
+      min-height: 570px;
+      padding: 110px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(ellipse at 80% 40%, #10366a 0%, transparent 50%);
+    }
+
+    .hero-content { max-width: 680px; }
+
+    .tag {
+      color: #168cff;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.08;
+      margin: 22px 0;
+    }
+
+    h1 span { color: #168cff; }
+
+    .hero p {
+      color: #aeb9ca;
+      font-size: 18px;
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #0876ed, #16a2ff);
+      color: white;
+      text-decoration: none;
+      padding: 14px 27px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    section { padding: 85px 8%; }
+
+    .section-title {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: #9ca9bb;
+      margin-bottom: 38px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service {
+      padding: 28px;
+      background: #111a2a;
+      border: 1px solid #25334a;
+      border-radius: 12px;
+    }
+
+    .service .symbol {
+      color: #168cff;
+      font-size: 30px;
+    }
+
+    .service h3 { margin: 12px 0; }
+
+    .service p {
+      color: #aeb9ca;
+      font-size: 14px;
+    }
+
+    .about {
+      background: #0d1422;
+    }
+
+    .about p {
+      max-width: 720px;
+      color: #b3bfd0;
+      margin-top: 18px;
+    }
+
+    .contact {
+      text-align: center;
+      background: radial-gradient(ellipse, #102b50, #080c16 70%);
+    }
+
+    .contact p {
+      color: #b3bfd0;
+      margin: 18px 0 28px;
+    }
+
+    footer {
+      padding: 25px 8%;
+      text-align: center;
+      color: #8290a5;
+      border-top: 1px solid #202a3b;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 490px;
+        padding: 75px 7%;
+      }
+
+      section { padding: 65px 7%; }
+
+      .services { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">NEXO<span>.</span></div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="tag">NEXO DIGITAL STUDIO</div>
+        <h1>Sua empresa conectada ao <span>futuro.</span></h1>
+        <p>
+          Criamos experiências digitais modernas para empresas
+          que desejam construir uma presença profissional na internet.
+        </p>
+        <a href="#contato" class="btn">Conheça nossos serviços →</a>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <h2 class="section-title">Nossas soluções</h2>
+      <p class="subtitle">Tecnologia e criatividade para seu negócio.</p>
+
+      <div class="services">
+        <article class="service">
+          <div class="symbol">⌘</div>
+          <h3>Criação de sites</h3>
+          <p>Sites modernos, responsivos e personalizados para sua empresa.</p>
+        </article>
+
+        <article class="service">
+          <div class="symbol">✳</div>
+          <h3>Design digital</h3>
+          <p>Identidade visual e materiais digitais para sua marca.</p>
+        </article>
+
+        <article class="service">
+          <div class="symbol">↗</div>
+          <h3>Presença online</h3>
+          <p>Soluções para apresentar seu negócio ao mundo digital.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <h2 class="section-title">Sobre a NEXO</h2>
+      <p>
+        A NEXO Digital Studio nasceu com o propósito de aproximar
+        empresas da tecnologia. Desenvolvemos soluções digitais
+        com foco em design, funcionalidade e experiência do usuário.
+      </p>
+    </section>
+
+    <section class="contact" id="contato">
+      <h2 class="section-title">Vamos criar algo incrível?</h2>
+      <p>Seu próximo projeto digital começa com uma conversa.</p>
+      <a href="mailto:contato@exemplo.com" class="btn">
+        Entre em contato →
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 NEXO Digital Studio. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
